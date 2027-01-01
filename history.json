@@ -2,26 +2,6 @@
   "covered_stories": [
     {
       "date": "2026-12-29",
-      "title": "U.S. Strikes Cuban Naval Shipyard; Havana Expels Diplomats"
-    },
-    {
-      "date": "2026-12-29",
-      "title": "Global Condemnation Meets Washington's 2026 Pressure Campaign"
-    },
-    {
-      "date": "2026-12-29",
-      "title": "Transnet Force Majeure Exposes Port Cyber Fragility"
-    },
-    {
-      "date": "2026-12-29",
-      "title": "Sasol Outperforms Softer Local Tape"
-    },
-    {
-      "date": "2026-12-29",
-      "title": "Trump Calls the Federal Reserve the U.S.'s \"Biggest, Most Dangerous Enemy\""
-    },
-    {
-      "date": "2026-12-29",
       "title": "5.06% Yields Squeeze Equities Ahead of FOMC Minutes"
     },
     {
@@ -159,12 +139,53 @@
     {
       "date": "2027-01-01",
       "title": "Anthropic (`ANT`: $144.70, -5.65% 1D | 5D: -5.4%)"
+    },
+    {
+      "date": "2027-01-01",
+      "title": "Jan. 10 Deadline Cited in Israel Residence Standoff"
+    },
+    {
+      "date": "2027-01-01",
+      "title": "Oklahoma Comprehensive Privacy Law Takes Effect"
+    },
+    {
+      "date": "2027-01-01",
+      "title": "Rand Weakens Alongside $90+ Crude Shock"
+    },
+    {
+      "date": "2027-01-01",
+      "title": "Resource Tilt Shields JSE Top 40 From Global Tech Sell-Off"
+    },
+    {
+      "date": "2027-01-01",
+      "title": "Domestic Financial & Utility Baselines Entering 2027"
+    },
+    {
+      "date": "2027-01-01",
+      "title": "Proposed 15% EU Tariff Faces Multi-Month Enforcement Lag"
+    },
+    {
+      "date": "2027-01-01",
+      "title": "Long-End Yield Stress Triggers Defensive Sector Rotation"
+    },
+    {
+      "date": "2027-01-01",
+      "title": "Stagflation Hedge Bid Lifts Brent and Gold"
+    },
+    {
+      "date": "2027-01-01",
+      "title": "Glencore (`GLN.JO`: R119.05, +6.60% | 5D: +7.4% | +3.2\u03c3)"
+    },
+    {
+      "date": "2027-01-01",
+      "title": "Visa (`V`: $434.24, -2.00% | 5D: -1.5% | -1.6\u03c3)"
     }
   ],
   "pitched_tickers": [
     "JSE.JO",
     "FIX",
     "MSP.JO",
-    "BTN.JO"
+    "BTN.JO",
+    "LHC.JO"
   ]
 }
