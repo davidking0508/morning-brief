@@ -127,11 +127,44 @@
     {
       "date": "2026-12-31",
       "title": "PepsiCo (`PEP`: $138.78, -2.16% | -1.5\u03c3)"
+    },
+    {
+      "date": "2027-01-01",
+      "title": "Trump Sets Retaliation Line on Cuba After Havana Strikes"
+    },
+    {
+      "date": "2027-01-01",
+      "title": "Israel Power-Transition Standoff at Prime Minister's Residence"
+    },
+    {
+      "date": "2027-01-01",
+      "title": "No Net-New Holiday Policy Filings as Commodity Surge Reshapes SA Terms of Trade"
+    },
+    {
+      "date": "2027-01-01",
+      "title": "EU Pushes Back on Proposed 15% US Tariff as Trade-War Scope Expands"
+    },
+    {
+      "date": "2027-01-01",
+      "title": "5.20% US 10-Year Yield Drives Broad Equity Risk-Off"
+    },
+    {
+      "date": "2027-01-01",
+      "title": "Micron (`MU`: $680.03, -2.61% 1D | 5D: -11.8%)"
+    },
+    {
+      "date": "2027-01-01",
+      "title": "Visa (`V`: $434.24, -2.00% 1D | -1.6\u03c3) & GE Aerospace (`GE`: $340.96, -2.98% 1D | -1.5\u03c3)"
+    },
+    {
+      "date": "2027-01-01",
+      "title": "Anthropic (`ANT`: $144.70, -5.65% 1D | 5D: -5.4%)"
     }
   ],
   "pitched_tickers": [
     "JSE.JO",
     "FIX",
-    "MSP.JO"
+    "MSP.JO",
+    "BTN.JO"
   ]
 }
