@@ -1,50 +1,6 @@
 {
   "covered_stories": [
     {
-      "date": "2026-12-29",
-      "title": "5.06% Yields Squeeze Equities Ahead of FOMC Minutes"
-    },
-    {
-      "date": "2026-12-29",
-      "title": "Hormuz Shock Defined 2026's Stagflationary Reversal"
-    },
-    {
-      "date": "2026-12-29",
-      "title": "ASML (`ASML`) \u2014 $1,402.11 (+4.28% 1D | 5D: -2.2%)"
-    },
-    {
-      "date": "2026-12-29",
-      "title": "Crypto-Exposed Equities Sector Rout (Coinbase, Circle, Robinhood, Strategy)"
-    },
-    {
-      "date": "2026-12-29",
-      "title": "Primary Driver"
-    },
-    {
-      "date": "2026-12-29",
-      "title": "Flows & On-Chain Signal"
-    },
-    {
-      "date": "2026-12-29",
-      "title": "Takeaway"
-    },
-    {
-      "date": "2026-12-30",
-      "title": "UK Breaks With Washington Over Havana Strike Legality"
-    },
-    {
-      "date": "2026-12-30",
-      "title": "Russia and China Force Emergency UN Security Council Session"
-    },
-    {
-      "date": "2026-12-30",
-      "title": "NDB Begins Disbursing R1.4 Billion Eskom Battery Loan"
-    },
-    {
-      "date": "2026-12-30",
-      "title": "Treasury Proposes 20% Online Gambling Tax Ahead of February Budget"
-    },
-    {
       "date": "2026-12-30",
       "title": "Weak Rand at R17.93 Locks In January Petrol Hike After ~R6/l Annual Surge"
     },
@@ -179,6 +135,50 @@
     {
       "date": "2027-01-01",
       "title": "Visa (`V`: $434.24, -2.00% | 5D: -1.5% | -1.6\u03c3)"
+    },
+    {
+      "date": "2027-01-02",
+      "title": "Iran Convenes Five-Nation Regional Summit as Trump Keeps Strike Risk Live"
+    },
+    {
+      "date": "2027-01-02",
+      "title": "Havana Pivots to Seeking \"Serious\" Talks as Global Pushback Mounts Against US Strikes"
+    },
+    {
+      "date": "2027-01-02",
+      "title": "Temporary Fuel Levy Relief Expires Tuesday as Brent Tops $90"
+    },
+    {
+      "date": "2027-01-02",
+      "title": "Eskom Completes Full Calendar Year 2026 Without Load Shedding"
+    },
+    {
+      "date": "2027-01-02",
+      "title": "Proposed 20% National Online Gambling Tax Faces February Budget Showdown"
+    },
+    {
+      "date": "2027-01-02",
+      "title": "15% US Refined Copper Tariff Triggers 10% Futures Spike"
+    },
+    {
+      "date": "2027-01-02",
+      "title": "Hawkish Fed Path Deepens as Two-Year Yields Approach Three-Hike Pricing"
+    },
+    {
+      "date": "2027-01-02",
+      "title": "Four-Month Equity Pullback Leaves Energy Sole Green US Sector"
+    },
+    {
+      "date": "2027-01-02",
+      "title": "Anglo American (`AGL.JO`: R766.55, +4.52% 1D | 5D: +5.7% | \u26a1+2.1\u03c3)"
+    },
+    {
+      "date": "2027-01-02",
+      "title": "BHP Group (`BHG.JO`: R697.30, +3.37% 1D | 5D: +3.6% | \u26a1+1.8\u03c3)"
+    },
+    {
+      "date": "2027-01-02",
+      "title": "Glencore (`GLN.JO`: R119.05, +6.60% 1D | 5D: +7.4% | \u26a1+3.2\u03c3)"
     }
   ],
   "pitched_tickers": [
@@ -186,6 +186,7 @@
     "FIX",
     "MSP.JO",
     "BTN.JO",
-    "LHC.JO"
+    "LHC.JO",
+    "APTV"
   ]
 }
